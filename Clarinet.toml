@@ -1,0 +1,31 @@
+[project]
+name = 'Transparent-Municipal-Budget-Audit-Layer'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Transparent-Municipal-Budget-Audit-Layer]
+path = 'contracts/Transparent-Municipal-Budget-Audit-Layer.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.budget-amendments]
+path = 'contracts/budget-amendments.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.budget-anomaly-flags]
+path = 'contracts/budget-anomaly-flags.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
